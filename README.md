@@ -34,3 +34,6 @@ Update Trigger
 Delete Trigger
 SQL Functions for order management
 Data consistency between databases
+
+Screenshots
+insert, update and delete trigger output
